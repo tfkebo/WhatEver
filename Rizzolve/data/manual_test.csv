@@ -1,0 +1,101 @@
+text,expected_category
+"hey its been 7 days and i still havent recieved my order",DELIVERY
+"where is my parcel? tracking hasnt updated in 4 days",DELIVERY
+"my package is delayed again when will it actually arrive",DELIVERY
+"delivary was supposed to be yesterday and nothing showed up",DELIVERY
+"how long does standard shipping usually take to texas",DELIVERY
+"do you offer express or next day delivary options",DELIVERY
+"still waiting on my package its been over a week now",DELIVERY
+"tracking says delivered but there is nothing at my door",DELIVERY
+"can you tell me the estimated arrival date for my shipment",DELIVERY
+"i was charged twice for the same purchase",PAYMENT
+"money got deducted from my bank but my order was never confirmed",PAYMENT
+"the payment page keeps crashing when i try to pay",PAYMENT
+"my card got declined even though i have enough balance",PAYMENT
+"what payment methods do you accept? do you take paypal",PAYMENT
+"there is an unauthorized transaction on my account from yesterday",PAYMENT
+"double charged on my credit card for order 48291",PAYMENT
+"why did my payment fail three times in a row",PAYMENT
+"can i pay using apple pay or google pay at checkout",PAYMENT
+"i cant login even after resetting my password",ACCOUNT
+"someone hacked my account and changed my email",ACCOUNT
+"how do i delete my account permanently",ACCOUNT
+"i need to update my phone number on my profile",ACCOUNT
+"forgot my pasword and the reset link isnt working",ACCOUNT
+"want to switch to my other account but it keeps logging me out",ACCOUNT
+"having registration problems trying to sign up with my gmail",ACCOUNT
+"my account has been compromised please lock it immediately",ACCOUNT
+"how can i edit my account details like my name",ACCOUNT
+"my refund still hasnt come after two weeks",REFUND
+"how do i get a refnd for a damaged item",REFUND
+"whats your refund policy for items bought on sale",REFUND
+"i returned my shoes 10 days ago where is my money",REFUND
+"can i track the status of my refund request",REFUND
+"still waiting for my refnd to hit my bank account",REFUND
+"they promised a full refund last monday and nothing yet",REFUND
+"do you give store credit or cash back for returns",REFUND
+"please send me a copy of my invoice for last months order",INVOICE
+"where can i download my tax invoice",INVOICE
+"i need a pdf receipt with my company vat number on it",INVOICE
+"check my invoice i think the tax amount is wrong",INVOICE
+"how do i get an invoice for my recent purchase",INVOICE
+"my billing statement is missing the discount code",INVOICE
+"can you resend the invoice to my work email",INVOICE
+"i need to speak to a real person not a bot",CONTACT
+"how do i contact customer service by phone",CONTACT
+"please connect me to a human agent right now",CONTACT
+"is there a support email or live chat i can use",CONTACT
+"nobody is answering my emails i need a representative",CONTACT
+"what are your customer support hours",CONTACT
+"can someone from support call me back today",CONTACT
+"please change the delivery address for my current order",SHIPPING
+"i entered the wrong shipping adress at checkout can you fix it",SHIPPING
+"how do i set up a new default shipping address",SHIPPING
+"need to update my shipping adress before it ships out",SHIPPING
+"can i add a second delivery address to my profile",SHIPPING
+"my apartment number is missing from the shipping address",SHIPPING
+"moved to a new place how do i change my shipping details",SHIPPING
+"i want to cancel my order before it gets shipped",CANCEL
+"is there a cancellation fee if i cancel today",CANCEL
+"how much do you charge for cancelling a booking",CANCEL
+"will i be charged a penalty if i cancel my plan",CANCEL
+"do you have any fees for early cancellation",CANCEL
+"are there cancellation charges after 24 hours",CANCEL
+"i want to unsubscribe from your marketing emails",SUBSCRIPTION
+"how do i sign up for the weekly newsletter",SUBSCRIPTION
+"stop sending me promotional emails please",SUBSCRIPTION
+"can i manage my email newsletter preferences",SUBSCRIPTION
+"i clicked unsubscribe twice and im still getting newsletters",SUBSCRIPTION
+"where do i subscribe to get updates on new arrivals",SUBSCRIPTION
+"my package arrived broken and the box was crushed",FEEDBACK
+"worst customer support ever nobody cares to help",FEEDBACK
+"i am very happy with your service everything was smooth",FEEDBACK
+"the product quality is terrible nothing like the photos",FEEDBACK
+"thanks so much for resolving my issue so quickly!!",FEEDBACK
+"i want to file a formal complaint about the rude driver",FEEDBACK
+"great experience fast shipping and nice packaging",FEEDBACK
+"this is ridiculous i will never buy from you again",FEEDBACK
+"can i change the size of the shirt in my order",ORDER
+"i need to cancel order 99210 i ordered the wrong color",ORDER
+"how do i place an order for multiple items",ORDER
+"where can i track my current order status",ORDER
+"i want to add one more item to my existing order",ORDER
+"accidentally ordered two of the same thing can i remove one",ORDER
+"my order is still processing after 3 days",ORDER
+"how do i modify my order before it ships",ORDER
+"pls help cant get into my acct",ACCOUNT
+"wheres my stuff?? ordered last week",DELIVERY
+"got billed 2x for 1 item!!",PAYMENT
+"need my bill/invoice asap for expense report",INVOICE
+"talk to human pls",CONTACT
+"wrong adress on my order pls fix",SHIPPING
+"is there a fee to cancel?",CANCEL
+"unsubscribe me from newsletter",SUBSCRIPTION
+"awesome product 5 stars",FEEDBACK
+"want to return this and get my money back",REFUND
+"track order #55123",ORDER
+"still no refnd after 12 days this is unacceptable",REFUND
+"cant pay keeps giving error 500",PAYMENT
+"my parcel is lost in transit",DELIVERY
+"how do i change my password",ACCOUNT
+"i have a complaint about my recent experience",FEEDBACK

@@ -1,0 +1,19 @@
+text,expected_sentiment
+"this is ridiculous, still no delivery",Negative
+"i am very happy with your service",Positive
+"not happy with the product",Negative
+"worst customer support ever",Negative
+"thanks, everything was resolved",Positive
+"its been 7 days and nobody has delivered my package",Negative
+"what payment methods do you accept?",Neutral
+"where can i find my invoice?",Neutral
+"my package arrived broken and damaged",Negative
+"great experience, fast shipping and helpful team",Positive
+"i need to update my shipping address",Neutral
+"can you tell me your customer support hours?",Neutral
+"i was charged twice and nobody is replying, terrible service",Negative
+"love the quality, will definitely order again!",Positive
+"please cancel my order #12345",Neutral
+"the app keeps crashing, so frustrating",Negative
+"thank you for the quick refund!",Positive
+"how do i reset my password?",Neutral

@@ -1,0 +1,105 @@
+{
+    "selected_model": "word_char_tfidf_logreg",
+    "evaluation_dataset": "data/manual_test.csv",
+    "accuracy": 0.74,
+    "macro_precision": 0.852153110047847,
+    "macro_recall": 0.7566706021251477,
+    "macro_f1": 0.757637099742363,
+    "weighted_f1": 0.7364579236552922,
+    "training_records": 19257,
+    "testing_records": 100,
+    "categories": [
+        "ACCOUNT",
+        "CANCEL",
+        "CONTACT",
+        "DELIVERY",
+        "FEEDBACK",
+        "INVOICE",
+        "ORDER",
+        "PAYMENT",
+        "REFUND",
+        "SHIPPING",
+        "SUBSCRIPTION"
+    ],
+    "classification_report": {
+        "ACCOUNT": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 11.0
+        },
+        "CANCEL": {
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.9230769230769231,
+            "support": 7.0
+        },
+        "CONTACT": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 8.0
+        },
+        "DELIVERY": {
+            "precision": 0.625,
+            "recall": 0.45454545454545453,
+            "f1-score": 0.5263157894736842,
+            "support": 11.0
+        },
+        "FEEDBACK": {
+            "precision": 1.0,
+            "recall": 0.3,
+            "f1-score": 0.46153846153846156,
+            "support": 10.0
+        },
+        "INVOICE": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 8.0
+        },
+        "ORDER": {
+            "precision": 0.47368421052631576,
+            "recall": 1.0,
+            "f1-score": 0.6428571428571429,
+            "support": 9.0
+        },
+        "PAYMENT": {
+            "precision": 1.0,
+            "recall": 0.45454545454545453,
+            "f1-score": 0.625,
+            "support": 11.0
+        },
+        "REFUND": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1-score": 0.9,
+            "support": 10.0
+        },
+        "SHIPPING": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 8.0
+        },
+        "SUBSCRIPTION": {
+            "precision": 1.0,
+            "recall": 0.8571428571428571,
+            "f1-score": 0.9230769230769231,
+            "support": 7.0
+        },
+        "accuracy": 0.74,
+        "macro avg": {
+            "precision": 0.852153110047847,
+            "recall": 0.7566706021251477,
+            "f1-score": 0.757637099742363,
+            "support": 100.0
+        },
+        "weighted avg": {
+            "precision": 0.8363815789473685,
+            "recall": 0.74,
+            "f1-score": 0.7364579236552922,
+            "support": 100.0
+        }
+    }
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "model": "LogReg_Word_1gram_C1",
+        "cv_accuracy": 0.9972,
+        "cv_macro_precision": 0.9975,
+        "cv_macro_recall": 0.9973,
+        "cv_macro_f1": 0.9974,
+        "cv_weighted_f1": 0.9972
+    },
+    {
+        "model": "LogReg_Word_1_2gram_C1",
+        "cv_accuracy": 0.9972,
+        "cv_macro_precision": 0.9974,
+        "cv_macro_recall": 0.9974,
+        "cv_macro_f1": 0.9974,
+        "cv_weighted_f1": 0.9972
+    },
+    {
+        "model": "LogReg_WordChar_C2",
+        "cv_accuracy": 0.9994,
+        "cv_macro_precision": 0.9994,
+        "cv_macro_recall": 0.9995,
+        "cv_macro_f1": 0.9994,
+        "cv_weighted_f1": 0.9994
+    },
+    {
+        "model": "MultinomialNB_Word_1_2gram_a0.5",
+        "cv_accuracy": 0.9965,
+        "cv_macro_precision": 0.9968,
+        "cv_macro_recall": 0.9965,
+        "cv_macro_f1": 0.9966,
+        "cv_weighted_f1": 0.9965
+    },
+    {
+        "model": "MultinomialNB_WordChar_a0.5",
+        "cv_accuracy": 0.9993,
+        "cv_macro_precision": 0.9989,
+        "cv_macro_recall": 0.9995,
+        "cv_macro_f1": 0.9992,
+        "cv_weighted_f1": 0.9993
+    },
+    {
+        "model": "LinearSVC_Word_1_2gram_C1",
+        "cv_accuracy": 0.9984,
+        "cv_macro_precision": 0.9987,
+        "cv_macro_recall": 0.9985,
+        "cv_macro_f1": 0.9986,
+        "cv_weighted_f1": 0.9984
+    },
+    {
+        "model": "LinearSVC_WordChar_C1",
+        "cv_accuracy": 0.9998,
+        "cv_macro_precision": 0.9998,
+        "cv_macro_recall": 0.9999,
+        "cv_macro_f1": 0.9998,
+        "cv_weighted_f1": 0.9998
+    }
+]

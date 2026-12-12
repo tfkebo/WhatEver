@@ -1,0 +1,27 @@
+text,expected_category,predicted_category,confidence
+hey its been 7 days and i still havent recieved my order,DELIVERY,ORDER,0.4961
+where is my parcel? tracking hasnt updated in 4 days,DELIVERY,REFUND,0.2059
+delivary was supposed to be yesterday and nothing showed up,DELIVERY,ACCOUNT,0.1831
+still waiting on my package its been over a week now,DELIVERY,ACCOUNT,0.3468
+i was charged twice for the same purchase,PAYMENT,ORDER,0.4435
+money got deducted from my bank but my order was never confirmed,PAYMENT,ORDER,0.406
+my card got declined even though i have enough balance,PAYMENT,ACCOUNT,0.2647
+there is an unauthorized transaction on my account from yesterday,PAYMENT,ACCOUNT,0.8543
+double charged on my credit card for order 48291,PAYMENT,ORDER,0.3781
+still waiting for my refnd to hit my bank account,REFUND,ACCOUNT,0.8946
+i need a pdf receipt with my company vat number on it,INVOICE,ACCOUNT,0.2974
+my billing statement is missing the discount code,INVOICE,ACCOUNT,0.7034
+nobody is answering my emails i need a representative,CONTACT,ACCOUNT,0.483
+moved to a new place how do i change my shipping details,SHIPPING,DELIVERY,0.3406
+i want to cancel my order before it gets shipped,CANCEL,ORDER,0.7465
+stop sending me promotional emails please,SUBSCRIPTION,ACCOUNT,0.3219
+my package arrived broken and the box was crushed,FEEDBACK,DELIVERY,0.7033
+worst customer support ever nobody cares to help,FEEDBACK,CONTACT,0.9874
+the product quality is terrible nothing like the photos,FEEDBACK,ORDER,0.3073
+thanks so much for resolving my issue so quickly!!,FEEDBACK,ACCOUNT,0.5051
+great experience fast shipping and nice packaging,FEEDBACK,DELIVERY,0.5999
+this is ridiculous i will never buy from you again,FEEDBACK,ORDER,0.2559
+wheres my stuff?? ordered last week,DELIVERY,ORDER,0.5492
+got billed 2x for 1 item!!,PAYMENT,ORDER,0.4044
+awesome product 5 stars,FEEDBACK,ORDER,0.8692
+my parcel is lost in transit,DELIVERY,ACCOUNT,0.3425

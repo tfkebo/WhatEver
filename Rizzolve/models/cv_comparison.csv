@@ -1,0 +1,8 @@
+model,cv_accuracy,cv_macro_precision,cv_macro_recall,cv_macro_f1,cv_weighted_f1
+LinearSVC_WordChar_C1,0.9998,0.9998,0.9999,0.9998,0.9998
+LogReg_WordChar_C2,0.9994,0.9994,0.9995,0.9994,0.9994
+MultinomialNB_WordChar_a0.5,0.9993,0.9989,0.9995,0.9992,0.9993
+LinearSVC_Word_1_2gram_C1,0.9984,0.9987,0.9985,0.9986,0.9984
+LogReg_Word_1gram_C1,0.9972,0.9975,0.9973,0.9974,0.9972
+LogReg_Word_1_2gram_C1,0.9972,0.9974,0.9974,0.9974,0.9972
+MultinomialNB_Word_1_2gram_a0.5,0.9965,0.9968,0.9965,0.9966,0.9965

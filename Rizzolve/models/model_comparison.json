@@ -1,0 +1,36 @@
+{
+    "word_tfidf_logreg": {
+        "random_split": {
+            "accuracy": 0.99730010384216,
+            "macro_precision": 0.9977578303857713,
+            "macro_recall": 0.9971450652088403,
+            "macro_f1": 0.9974400967573355,
+            "weighted_f1": 0.9972988113735838
+        },
+        "manual_test": {
+            "accuracy": 0.65,
+            "macro_precision": 0.7727272727272727,
+            "macro_recall": 0.6673356946084219,
+            "macro_f1": 0.670959595959596,
+            "weighted_f1": 0.6448373015873016,
+            "mean_confidence": 0.5774801012899858
+        }
+    },
+    "word_char_tfidf_logreg": {
+        "random_split": {
+            "accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0,
+            "weighted_f1": 1.0
+        },
+        "manual_test": {
+            "accuracy": 0.74,
+            "macro_precision": 0.852153110047847,
+            "macro_recall": 0.7566706021251477,
+            "macro_f1": 0.757637099742363,
+            "weighted_f1": 0.7364579236552922,
+            "mean_confidence": 0.7181700639853835
+        }
+    }
+}
